@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Jogo de Herói</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>⚔️ Jogo de Herói</h1>
+
+    <input type="text" id="nome" placeholder="Nome do herói">
+    <input type="number" id="idade" placeholder="Idade do herói">
+
+    <select id="tipo">
+      <option value="">Selecione o tipo</option>
+      <option value="guerreiro">Guerreiro</option>
+      <option value="mago">Mago</option>
+      <option value="monge">Monge</option>
+      <option value="ninja">Ninja</option>
+    </select>
+
+    <button onclick="criarHeroi()">Atacar</button>
+
+    <p id="resultado"></p>
+  </div>
+
+  <script src="./engine.js"></script>
+</body>
+</html>
